@@ -3,32 +3,12 @@
   "WorkspaceRootPath": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\validations\\notfuturedateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:validations\\notfuturedateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\migrations\\20250825071519_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:migrations\\20250825071519_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|f:\\parveen\\dotnetsource\\employeemanagement\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81C2B069-B8DD-4A0C-8A38-70EFC8295179}|EmployeeApp.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,96 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "EmployeeController.cs",
               "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
               "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T07:30:56.571Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "Models\\Employee.cs",
-              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Models\\Employee.cs",
-              "RelativeToolTip": "Models\\Employee.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAIwCEAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T07:23:19.918Z",
+              "WhenOpened": "2025-08-28T07:47:41.281Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "NotFutureDateAttribute.cs",
-              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Validations\\NotFutureDateAttribute.cs",
-              "RelativeDocumentMoniker": "Validations\\NotFutureDateAttribute.cs",
-              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Validations\\NotFutureDateAttribute.cs",
-              "RelativeToolTip": "Validations\\NotFutureDateAttribute.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T07:20:31.776Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Views\\Employee\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employee\\Index.cshtml",
-              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Views\\Employee\\Index.cshtml",
-              "RelativeToolTip": "Views\\Employee\\Index.cshtml",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGcAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T07:19:20.393Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABwAAAAAAAAAAAAiwCgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T07:16:48.015Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20250825071519_InitialCreate.cs",
-              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Migrations\\20250825071519_InitialCreate.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250825071519_InitialCreate.cs",
-              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Migrations\\20250825071519_InitialCreate.cs",
-              "RelativeToolTip": "Migrations\\20250825071519_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T07:15:19.469Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
-              "ToolTip": "F:\\Parveen\\DOTNETSOURCE\\EmployeeManagement\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAwwBIAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T07:13:08.425Z",
+              "WhenOpened": "2025-08-28T07:45:41.796Z",
               "EditorCaption": ""
             }
           ]

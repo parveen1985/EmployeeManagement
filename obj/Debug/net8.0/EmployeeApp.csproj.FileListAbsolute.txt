@@ -162,10 +162,10 @@ F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\staticwebassets.buil
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\staticwebassets.development.json
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\Employee.2905E044.Up2Date
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\EmployeeApp.dll
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\refint\EmployeeApp.dll
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\EmployeeApp.pdb
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\EmployeeApp.genruntimeconfig.cache
 F:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\ref\EmployeeApp.dll
+f:\Parveen\DOTNETSOURCE\EmployeeManagement\obj\Debug\net8.0\EmployeeApp.sourcelink.json
